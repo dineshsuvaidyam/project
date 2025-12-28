@@ -1,0 +1,267 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.nav{
+    width: 100%;
+    height: 55px;
+    background-color: red;
+}
+.navbar{
+    width: 100%;
+    display: flex;
+}
+.logo{
+    width: 80%;
+    height: 55px;
+    background-color: red;
+}
+.icon{
+    width: 20%;
+    height: 55px;
+}
+.icon table {
+    float: right;
+    margin-right: 25px;
+}
+.icon th i {
+    padding: 15px;
+    font-size: 16px;
+    background-color: rgb(238, 230, 230);
+    border-radius: 30px;
+    margin-right: 5px;
+   
+}
+#navbar-logo{
+    margin-left: 3vw;
+    padding: 2vw;
+}
+.main{
+    width: 100%;
+    display: flex;
+
+}
+.left{
+    width: 17%;
+    height: 55vw;
+    background-color: red;
+
+}
+.left ul{
+    list-style-type: none;
+    margin-top: 5vw;
+   
+}
+.left li i{
+    margin-left: 10px;
+    color: white;
+    font-size: 20px;
+}
+.left li a {
+    text-decoration: none;
+    line-height: 3vw;
+    color: whitesmoke;
+    font-size: 20px;
+    margin-left: 5px;
+}
+.right{
+    width: 83%;
+    height: 55vw;
+    background-color:white;
+}
+.top-box{
+    display: flex;
+    margin-top: 3.5vw;
+}
+.box1{
+    width: 25vw;
+    height: 11vw;
+    border: 1px solid red;
+    margin-left: 2vw;
+    border-radius: 5px;
+    box-shadow: 0px 15px black;
+    
+}.box1 h4{
+    margin: 1.5vw 0px 0px 20px;
+}
+.amount{
+    float: right;
+    margin: -23px 15px 0px 0px;
+    font-size: 20px;
+}
+.box1 hr{
+    margin: 10px 10px 0px 10px;
+}
+.circal-top{
+    display: flex;
+    margin-top: 1vw;
+}
+.circal-top1{
+    width: 3vw;
+    height: 3vw;
+    margin-left: 3.4vw;
+    border: 5px solid lightgrey;
+    border-radius: 50px;
+    border-bottom-color: red;
+    border-right-color: red;
+    border-top-color: red;
+}
+.circal-top2{
+    width: 3vw;
+    height: 3vw;
+    margin-left: 3.4vw;
+    border: 5px solid lightgrey;
+    border-radius: 50px;
+    border-bottom-color: red;
+    border-right-color: red
+}
+.circal-top3{
+    width: 3vw;
+    height: 3vw;
+    margin-left: 3.4vw;
+    border: 5px solid lightgrey;
+    border-radius: 50px;
+    border-bottom-color: red;
+}
+.circal-pre{
+    text-align: center;
+    padding-top: 12px;
+}
+.box1 table th{
+    display: flex;
+    margin-left: 2.5vw;
+}
+.box1 table th p{
+    margin-right: 20px;
+    padding-top: 5px;
+    color: rgb(250, 70, 70);
+}
+.buttom-box{
+    display: flex;
+    padding-top: 4vw;
+    width: 100%;
+}
+.buttom-box1{
+    width: 50%;
+    height: 27vw;
+    border: 1px solid red;
+    margin-left: 2vw;
+    border-radius: 20px;
+    padding: 20px 25px 25px 25px;
+}
+.info-circal{
+    float: right;
+    color: rgb(161, 177, 192);
+    font-size: 20px;
+    padding: 7px;
+}
+.buttom-box1 hr{
+    margin-top: 15px;
+}
+.buttom-content{
+    margin-top: 25px;
+    display: flex;
+}
+.buttom-circal-up{
+    width: 18vw;
+    height: 18vw;
+    padding: 7px;
+    border: 12px solid red;
+    border-radius: 18vw;
+    border-bottom-color: rgb(250, 250, 15);
+    border-right-color: rgb(112, 112, 241);
+    border-top-color: rgb(250, 40, 145);
+}
+.buttom-circal-down{
+    width: 17.4vw;
+    height: 17.3vw;
+    border: 5px solid rgb(225, 236, 247);
+    border-radius: 18vw;
+    text-align: center;
+} 
+.buttom-circal-down h2{
+    padding-top: 7vw;
+}
+.colorbox{
+    margin-left: 1rem;
+}
+.color-b{
+    width: 2.5vw;
+    height: 2.5vw;
+    margin-top: 1rem;
+    background-color: blue;
+}
+.color-y{
+    width: 2.5vw;
+    height: 2.5vw;
+    margin-top: 2rem;
+    background-color: yellow;
+}
+.color-r{
+    width: 2.5vw;
+    height: 2.5vw;
+    margin-top: 2rem;
+    background-color: red;
+}
+.color-p{
+    width: 2.5vw;
+    height: 2.5vw;
+    margin-top: 2rem;
+    background-color: hotpink;
+}
+.color-content{
+    margin-left: 10px;
+    margin-top: 20px;
+}
+.draft{
+    font-size: 20px;
+}
+.emp{
+    font-size: 20px;
+    margin-top: 40px;
+}
+.progress{
+    font-size: 20px;
+    margin-top: 50px;
+}
+.completed{
+    font-size: 20px;
+    margin-top: 40px;
+}
+.buttom-box2{
+    width: 39.5%;
+    height: 27vw;
+    background-color: rgb(250, 243, 243);
+    margin-left: 2vw;
+    border-radius: 20px;
+    padding: 20px 0px 25px 0px;
+}
+.calendar{
+    padding: 8px 20px 20px 20px;
+}
+.calendar hr{
+    margin: 10px 0px 10px 0px;
+}
+.infocircle-box2{
+    float: right;
+    font-size: 20px;
+    margin-top: -1.5rem;
+}
+.calendar-icon{
+    float: right;
+    margin-top: -20px;
+    font-size: 17px;
+}
+.date{
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+}
+.date tr td {
+    padding: 1rem;
+
+}
+#date{
+    background-color: red;
+    border-radius: 8px;
+}
